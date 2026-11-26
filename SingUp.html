@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="SignUp.css">
+</head>
+<body>
+    <div class="SignUp">
+        <form onsubmit="if (password.value !== confirmPassword.value) 
+           { alert('Fjalëkalimet nuk janë të njëjta!'); return false; }" class="SignUp">
+            <i class="fa-solid fa-user"></i>
+            <label for="emri">Emri:</label><br>
+            <input type="text" name="emri" id="emri" required><br><br>
+            <i class="fa-solid fa-user"></i>
+            <label for="mbiemri">Mbiemri:</label><br>
+            <input type="text" name="mbiemri" id="mbiemri" required><br><br>
+            <i class="fa-solid fa-phone"></i>
+            <label for="numri">Numri:</label><br>
+            <input type="number" name="numri" id="numri" required><br><br>
+           <i class="fa-solid fa-envelope"></i> 
+           <label for="email">Email:</label><br>
+            <input type="email" name="email" id="email" required><br><br>
+           <i class="fa-solid fa-unlock"></i>
+           <label for="password">Password:</label><br>
+           <input type="password" id="password" name="password" required><br><br>
+          <i class="fa-solid fa-unlock"></i>
+           <label for="confirmPassword">Confirm Password:</label><br>
+           <input type="password" id="confirmPassword" name="confirmPassword" required><br><br>
+
+           <button type="submit" class="butoni">Regjistrohu</button>
+        </form>
+    </div>
+</body>
+</html>
