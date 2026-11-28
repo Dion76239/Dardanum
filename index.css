@@ -17,7 +17,6 @@ nav {
   align-items: center;
   background: white;
   border-bottom: 2px solid black;
-  
 }
 
 .nav {
@@ -32,5 +31,22 @@ nav {
   height: 60px;
   margin: 0px;
   padding-right: 150px;
-  
 }
+
+a {
+  text-decoration: none;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  color: black;
+}
+
+a:hover{
+  color: green;
+  background: lightgray;
+}
+
+.home{
+  border-bottom: 2px solid black;
+}
+
+
