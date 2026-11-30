@@ -13,16 +13,16 @@
 
 nav {
   display: flex;
-  justify-content: space-between;
   align-items: center;
   background: white;
   border-bottom: 2px solid black;
+  gap: 100px;
 }
 
 .nav {
   display: flex;
   gap: 25px;
-  margin-left: 50px;
+  margin-left: px;
 }
 
 .logo {
@@ -30,7 +30,6 @@ nav {
   width: 50px;
   height: 60px;
   margin: 0px;
-  padding-right: 150px;
 }
 
 a {
@@ -40,13 +39,154 @@ a {
   color: black;
 }
 
-a:hover{
-  color: green;
-  background: lightgray;
+.other:hover {
+  transform: scale(1.1);
 }
 
-.home{
+.home {
   border-bottom: 2px solid black;
 }
 
+#search {
+  padding: 0 20px;
+  border-radius: 15px;
+  height: 40px;
+  width: 235px;
+  border: 2px solid rgba(149, 113, 113, 0.88);
+}
 
+select {
+  border: none;
+  outline: none;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  color: black;
+}
+
+select:hover {
+  transform: scale(1.1);
+}
+
+main {
+  display: flex;
+  box-sizing: border-box;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.radhit-content {
+  background-color: white(149, 113, 113, 0.88);
+  border-radius: 15px;
+  display: flex;
+  width: 100%;
+  height: 200px;
+  border: 2px solid rgba(149, 113, 113, 0.88);
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.radhit-content h2 {
+  background-color: inherit;
+  margin: 0;
+  margin-bottom: 40px;
+}
+
+.radhit-content input[type="range"] {
+  width: 100%;
+  accent-color: rgba(149, 113, 113, 0.88);
+}
+button {
+  padding: 10px 20px;
+  border-radius: 15px;
+  border: 2px solid rgba(149, 113, 113, 0.88);
+  background-color: white;
+  color: black;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 20px;
+}
+
+button:hover {
+  transform: scale(1.1);
+  background-color: rgba(149, 113, 113, 0.88);
+  color: white;
+}
+
+.permbajtja {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.produktet {
+  margin-left: 20px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* gjithmonë 4 kolona */
+  gap: 20px; 
+}
+
+.permbajtja-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 12px;
+  padding: 16px;
+  border: 2px solid black;
+  border-radius: 20px;
+  width: 350px;
+}
+
+.permbajtja h2 {
+  text-align: center;
+}
+
+.foto {
+  width: 100%;
+  height: 220px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.foto img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover; /* e prerë pa u deformuar */
+  border-radius: 8px;
+}
+
+.permbajtja-content p {
+  min-height: 3.6em; /* vend për 3 rreshta */
+}
+
+#prosit {
+  margin-top: auto;
+  padding: 8px 20px;
+  border-radius: 15px;
+}
+
+#prosit:hover {
+  transform: scale(1.1);
+  background-color: rgba(149, 113, 113, 0.88);
+}
+
+#uqk {
+  width: 100%;
+  height: auto;
+}
+
+.cmimi {
+  margin-top: 20px;
+}
+
+.cmimi p{
+  font-size: 18px;
+}
+
+#Albania{
+   width: 100%;
+  height: auto;
+}

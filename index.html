@@ -10,18 +10,153 @@
     </header>
 
     <nav class="navbar">
-      <div class="nav">
-        <a class="home" href="">Home</a>
-        <a href="">Rreth Nesh</a>
-        <a href="">Kontakti</a>
-        <a href="">Shërbimet</a>
-      </div>
-
       <div class="logo">
         <img src="DardanumImg.png" alt="" />
       </div>
+
+      <div class="nav">
+        <a class="home" href="">Home</a>
+        <a class="other" href="">Rreth Nesh</a>
+        <a class="other" href="">Kontakti</a>
+        <a class="other" href="">Shërbimet</a>
+
+        <select class="other" id="category">
+          <option value="Te Gjitha Kategorit" href="index.html">
+            Te Gjitha Kategorit
+          </option>
+          <option value="plisa">Plisa</option>
+          <option value="flamuj">Flamuj</option>
+          <option value="bluza">Bluza</option>
+          <option value="aksesore">Aksesorë</option>
+        </select>
+      </div>
+
+      <div class="Search">
+        <label for="search"></label>
+        <input id="search" type="text" placeholder="🔍 Search..." />
+      </div>
     </nav>
 
-    <main></main>
+    <main>
+      <div class="conatiner"></div>
+
+      <br /><br /><br /><br /><br /><br /><br /><br /><br />
+      <br /><br /><br /><br /><br /><br /><br /><br /><br />
+
+      <section class="radhit-content">
+        <h2>Radhit Sipas Cmimit</h2>
+
+        <input type="range" min="0" max="100" value="50" id="range" />
+        <button type="button">Radhit</button>
+      </section>
+
+      <section class="permbajtja">
+        <h2>Te Gjitha Kategorit</h2>
+
+        <div class="produktet">
+          <div class="permbajtja-content">
+            <h3>Plis</h3>
+            <div class="foto">
+              <img src="Plisi.png" alt="" />
+            </div>
+
+            <p>
+              Plisi është kapela tradicionale e bardhë e shqiptarëve, me shqipen
+              në plis.
+            </p>
+
+            <div class="cmimi">
+              <p><b>Çmimi: 2€ </b></p>
+            </div>
+
+            <button type="button" id="prosit">Porosit</button>
+          </div>
+
+          <div class="permbajtja-content">
+            <h3>Plis</h3>
+            <div class="foto">
+              <img src="PlisiKuqEzi.png" alt="" />
+            </div>
+
+            <p>
+              Plisi është kapela tradicionale e bardhë e shqiptarëve, me shqipen
+              në plis.
+            </p>
+
+            <div class="cmimi">
+              <p><b>Çmimi: 2€</b></p>
+            </div>
+
+            <button type="button" id="prosit">Porosit</button>
+          </div>
+
+          <div class="permbajtja-content">
+            <h3>Flamuri i UÇK-së</h3>
+            <div class="foto">
+              <img src="UQK.jpg" alt="" id="uqk" />
+            </div>
+
+            <p>
+             Simbol i lirisë, sakrificës dhe guximit.
+            Një flamur që përfaqëson historinë dhe
+            krenarinë e Kosovës.
+            </p>
+
+            <div class="cmimi">
+              <p><b>Çmimi: 10€</b></p>
+            </div>
+
+            <button type="button" id="prosit">Porosit</button>
+          </div>
+
+            <div class="permbajtja-content">
+            <h3>Flamuri i Kosovës</h3>
+            <div class="foto">
+              <img src="flamuri.jpg" alt="" id="uqk" />
+            </div>
+
+            <p>
+             Simbol i pavarësisë, shtetësisë dhe identitetit
+              të Kosovës. Përfaqëson bashkimin dhe krenarinë
+              e vendit tonë.
+            </p>
+
+            <div class="cmimi">
+              <p><b>Çmimi: 10€</b></p>
+            </div>
+
+            <button type="button" id="prosit">Porosit</button>
+          </div>
+
+          <div class="permbajtja-content">
+            <h3>Flamuri i Shqipetarve</h3>
+            <div class="foto">
+              <img src="albanian.jpg" alt="" id="Albania"/>
+            </div>
+
+            <p>
+              Simbol i historisë, guximit dhe krenarisë
+            shqiptare. Me shqiponjën e zezë dykrenare
+            dhe sfondin e kuq përfaqëson identitetin
+              dhe trashëgiminë tonë kombëtare.
+            </p>
+
+            <div class="cmimi">
+              <p><b>Çmimi: 10€</b></p>
+            </div>
+
+            <button type="button" id="prosit">Porosit</button>
+          </div>
+          
+        </div>
+      </section>
+    </main>
+
+
+    <footer>
+    
+
+    </footer>
+    
   </body>
 </html>
