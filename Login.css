@@ -46,8 +46,7 @@ button {
 }
 
 button:hover {
-  background-color: rgb(125, 250, 125);
-  transform: scale(1.05);
+  transform: scale(1.1);
 }
 
 .Logo {

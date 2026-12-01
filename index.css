@@ -215,6 +215,17 @@ button:hover {
 }
 
 #Adem {
-  height: auto;
+  width: 200px;
+  height: 200px;
 }
 
+#Muj {
+  width: 200px;
+  height: 200px;
+}
+
+footer {
+ border-top: 2px solid rgba(149, 113, 113, 0.88);
+ margin-top: 20px;  
+ padding: 20px;
+}
