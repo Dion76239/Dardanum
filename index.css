@@ -107,6 +107,8 @@ main {
   align-items: center;
   flex-direction: column;
   gap: 10px;
+  margin: 20px 0;
+  padding: 20px;
 }
 
 .radhit-content h2 {
@@ -265,3 +267,9 @@ footer h2 {
   color: white;
   background-color: #14213d;
 }
+
+#KapelShqiponja {
+  width: 200px;
+  height: 200px;
+}
+
