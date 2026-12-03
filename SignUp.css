@@ -86,3 +86,73 @@ form.SignUp input[type="number"]::-webkit-outer-spin-button {
     transform: translateY(-1px);
     box-shadow: 0 6px 16px rgba(230, 0, 0, 0.45);
 }
+
+@media (max-width: 900px) {
+
+    body {
+        padding: 25px;
+    }
+
+    div.SignUp {
+        max-width: 400px;
+        padding: 27px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 15px;
+        align-items: center;
+     }
+
+    div.SignUp {
+       width: 100%;
+       padding: 20px;
+       box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+       border-radius: 13px;
+       border: 1px solid rgba(200, 16, 46, 1);
+       
+    }
+
+    form.SignUp label {
+        font-size: 13px;
+    }
+
+    form.SignUp input {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    .butoni {
+        padding: 12px;
+        font-size: 15px;
+    }
+
+}
+
+@media (max-width: 380px) {
+    body {
+        padding: 12px;
+        align-items: center;
+        
+     }
+    div.SignUp {
+        max-width: 320px;
+        padding: 18px;
+    }
+    form.SignUp label {
+        font-size: 12px;
+    }
+
+    form.SignUp input {
+        padding: 8px;
+        font-size: 10px;
+    }
+
+    .butoni {
+        padding: 8px;
+        font-size: 14px;
+    }
+}
