@@ -5,7 +5,6 @@
     <link rel="stylesheet" href="index.css" />
   </head>
   <body>
-    
     <header>
       <div class="Kuq"></div>
     </header>
@@ -26,13 +25,21 @@
           <option value="kapela/plisa">Kapela/Plisa</option>
           <option value="flamuj">Flamuj</option>
           <option value="bluza">Bluza</option>
-          <option value="aksesore">Aksesorë</option>  
+          <option value="aksesore">Aksesorë</option>
         </select>
       </div>
 
       <div class="Search">
         <label for="search"></label>
         <input id="search" type="text" placeholder="🔍 Search..." />
+      </div>
+      <div class="ikonat">
+        <div class="like">
+          <a href="like.html"><img src="fotot/like.png" alt="like" /></a>
+        </div>
+        <div class="shporta">
+          <a href="shporta.html"><img src="fotot/trolley.png" alt="shporta" /></a>
+        </div>
       </div>
 
       <div class="login">
@@ -41,14 +48,11 @@
     </nav>
 
     <main>
-      <main>
-  <div class="container">
-    <img id="slideImage" src="fotot/flamuri.jpg" alt="Foto">
-  </div>
-</main>
+      <div class="container">
+        <img id="slideImage" src="fotot/flamuri.jpg" alt="Foto" />
+      </div>
 
-      <br /><br /><br /><br /><br /><br /><br /><br /><br />
-      <br /><br /><br /><br /><br /><br /><br /><br /><br />
+      <br /><br />
 
       <section class="radhit-content">
         <h2>Radhit Sipas Cmimit</h2>
@@ -61,7 +65,7 @@
         <h2>Te Gjitha Kategorit</h2>
 
         <div class="produktet">
-          <div class="permbajtja-content">
+          <div class="permbajtja-content menu-item" data-name="Plis" data-price="2">
             <h3>Plis</h3>
             <div class="foto">
               <img src="fotot/Plisi.png" alt="" />
@@ -75,11 +79,11 @@
             <div class="cmimi">
               <p><b>Çmimi: 2€ </b></p>
             </div>
-
+            <button type="button" class="btn-shto">Shto në Shportë</button>
             <button type="button" id="prosit">Porosit</button>
           </div>
 
-          <div class="permbajtja-content">
+          <div class="permbajtja-content menu-item" data-name="Plis" data-price="2">
             <h3>Plis</h3>
             <div class="foto">
               <img src="fotot/PlisiKuqEzi.png" alt="" />
@@ -93,11 +97,11 @@
             <div class="cmimi">
               <p><b>Çmimi: 2€</b></p>
             </div>
-
+            <button type="button" class="btn-shto">Shto në Shportë</button>
             <button type="button" id="prosit">Porosit</button>
           </div>
 
-          <div class="permbajtja-content">
+          <div class="permbajtja-content menu-item" data-name="Flamuri i UÇK-së" data-price="10">
             <h3>Flamuri i UÇK-së</h3>
             <div class="foto">
               <img src="fotot/UQK.jpg" alt="" id="Albania" />
@@ -111,11 +115,11 @@
             <div class="cmimi">
               <p><b>Çmimi: 10€</b></p>
             </div>
-
+            <button type="button" class="btn-shto">Shto në Shportë</button>
             <button type="button" id="prosit">Porosit</button>
           </div>
 
-          <div class="permbajtja-content">
+          <div class="permbajtja-content menu-item" data-name="Flamuri i Kosovës" data-price="10">
             <h3>Flamuri i Kosovës</h3>
             <div class="foto">
               <img src="fotot/flamuri.jpg" alt="" id="Albania" />
@@ -129,11 +133,11 @@
             <div class="cmimi">
               <p><b>Çmimi: 10€</b></p>
             </div>
-
+            <button type="button" class="btn-shto">Shto në Shportë</button>
             <button type="button" id="prosit">Porosit</button>
           </div>
 
-          <div class="permbajtja-content">
+          <div class="permbajtja-content menu-item" data-name="Flamuri i Shqipetarve" data-price="10">
             <h3>Flamuri i Shqipetarve</h3>
             <div class="foto">
               <img src="fotot/albanian.jpg" alt="" id="Albania" />
@@ -148,11 +152,11 @@
             <div class="cmimi">
               <p><b>Çmimi: 10€</b></p>
             </div>
-
+            <button type="button" class="btn-shto">Shto në Shportë</button>
             <button type="button" id="prosit">Porosit</button>
           </div>
 
-          <div class="permbajtja-content">
+          <div class="permbajtja-content menu-item" data-name="Pikturë e Adem Jasharit – Komandanti Legjendar" data-price="25">
             <h3>Pikturë e Adem Jasharit – Komandanti Legjendar</h3>
             <div class="foto">
               <img src="fotot/Adem Jashari.jpg" alt="" id="Adem" />
@@ -168,11 +172,11 @@
             <div class="cmimi">
               <p><b>Çmimi: 25€</b></p>
             </div>
-
+            <button type="button" class="btn-shto">Shto në Shportë</button>
             <button type="button" id="prosit">Porosit</button>
           </div>
 
-          <div class="permbajtja-content">
+          <div class="permbajtja-content menu-item" data-name="Plis" data-price="2">
             <h3>Plis</h3>
             <div class="foto">
               <img src="fotot/PlisiA.png" alt="" />
@@ -186,11 +190,11 @@
             <div class="cmimi">
               <p><b>Çmimi: 2€ </b></p>
             </div>
-
+            <button type="button" class="btn-shto">Shto në Shportë</button>
             <button type="button" id="prosit">Porosit</button>
           </div>
 
-          <div class="permbajtja-content">
+          <div class="permbajtja-content menu-item" data-name="Muj Krasniqi – Simbol i Qëndresës" data-price="25">
             <h3>Muj Krasniqi – Simbol i Qëndresës</h3>
             <div class="foto">
               <img
@@ -210,11 +214,11 @@
             <div class="cmimi">
               <p><b>Çmimi: 25€ </b></p>
             </div>
-
+            <button type="button" class="btn-shto">Shto në Shportë</button>
             <button type="button" id="prosit">Porosit</button>
           </div>
 
-          <div class="permbajtja-content">
+          <div class="permbajtja-content menu-item" data-name="Kapelë Shqiponja Kuq e Zi 🇦🇱" data-price="4.99">
             <h3>Kapelë Shqiponja Kuq e Zi 🇦🇱</h3>
             <div class="foto">
               <img
@@ -232,11 +236,11 @@
             <div class="cmimi">
               <p><b>Çmimi: 4,99€ </b></p>
             </div>
-
+            <button type="button" class="btn-shto">Shto në Shportë</button>
             <button type="button" id="prosit">Porosit</button>
           </div>
 
-          <div class="permbajtja-content">
+          <div class="permbajtja-content menu-item" data-name="Kapelë Shqipëri & Kosovë 🇦🇱🇽🇰" data-price="4.99">
             <h3>Kapelë Shqipëri & Kosovë 🇦🇱🇽🇰</h3>
             <div class="foto">
               <img
@@ -254,11 +258,11 @@
             <div class="cmimi">
               <p><b>Çmimi: 4,99€ </b></p>
             </div>
-
+            <button type="button" class="btn-shto">Shto në Shportë</button>
             <button type="button" id="prosit">Porosit</button>
           </div>
 
-          <div class="permbajtja-content">
+          <div class="permbajtja-content menu-item" data-name="Kapelë Kosova 🇽🇰" data-price="4.99">
             <h3>Kapelë Kosova 🇽🇰</h3>
             <div class="foto">
               <img
@@ -276,11 +280,11 @@
             <div class="cmimi">
               <p><b>Çmimi: 4,99€ </b></p>
             </div>
-
+            <button type="button" class="btn-shto">Shto në Shportë</button>
             <button type="button" id="prosit">Porosit</button>
           </div>
 
-          <div class="permbajtja-content">
+          <div class="permbajtja-content menu-item" data-name="Kapelë UÇK e kuqe" data-price="4.99">
             <h3>Kapelë UÇK e kuqe</h3>
             <div class="foto">
               <img
@@ -294,11 +298,12 @@
 
             <div class="cmimi">
               <p><b>Çmimi: 4,99€ </b></p>
-              <button type="button" id="prosit">Porosit</button>
             </div>
+            <button type="button" class="btn-shto">Shto në Shportë</button>
+            <button type="button" id="prosit">Porosit</button>
           </div>
 
-          <div class="permbajtja-content">
+          <div class="permbajtja-content menu-item" data-name="Kapelë UÇK e zezë" data-price="4.99">
             <h3>Kapelë UÇK e zezë</h3>
             <div class="foto">
               <img
@@ -316,7 +321,7 @@
             <div class="cmimi">
               <p><b>Çmimi: 4,99€ </b></p>
             </div>
-
+            <button type="button" class="btn-shto">Shto në Shportë</button>
             <button type="button" id="prosit">Porosit</button>
           </div>
         </div>

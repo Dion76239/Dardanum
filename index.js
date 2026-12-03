@@ -14,3 +14,21 @@ setInterval(()=>{
         slideImage.classList.remove("fade-out");
     },500);
 },3000);
+document.addEventListener("DOMContentLoaded", () => {
+  document.querySelectorAll(".menu-item").forEach((item) => {
+    const shtoBtn = item.querySelector(".btn-shto");
+
+    if (shtoBtn) {
+      shtoBtn.addEventListener("click", () => {
+        const name = item.dataset.name;
+        const price = parseFloat(item.dataset.price);
+
+        const currentOrder = JSON.parse(localStorage.getItem("dardanumOrder")) || [];
+        currentOrder.push({ name, price });
+        localStorage.setItem("dardanumOrder", JSON.stringify(currentOrder));
+
+        alert("U shtua në shportë: " + name);
+      });
+    }
+  });
+});

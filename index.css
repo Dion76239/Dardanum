@@ -1,8 +1,22 @@
 * {
-  background: white;
-  padding: 0%;
-  margin: 0%;
+  padding: 0;
+  margin: 0;
   box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: Arial, sans-serif;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.35), rgba(255, 255, 255, 0.35)),
+    url("fotot/IndexBackground.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  color: #111111;
 }
 
 .Kuq {
@@ -11,132 +25,185 @@
   background: linear-gradient(to right, rgb(159, 43, 43) 50%, black 50%);
 }
 
-nav {
+.navbar {
   display: flex;
   justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
   width: 100%;
+  padding: 10px 20px;
+  background-color: rgba(255, 255, 255, 0.94);
   border-bottom: 2px solid black;
   gap: 15px;
 }
 
-.nav {
-  display: flex;
-  gap: 20px;
-  margin-left: 0;
-  flex-wrap: wrap;
-}
-
 .logo {
   display: flex;
+  align-items: center;
   width: 50px;
   height: 60px;
-  margin: 0px;
 }
 
-a {
-  text-decoration: none;
-  font-family: Arial, sans-serif;
-  font-size: 16px;
-  color: black;
-}
-
-.other:hover {
-  transform: scale(1.1);
-}
-.container{
-    box-sizing: border-box;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    margin-top: 80px;
-    margin-left: auto;
-    margin-right: auto;
-    border: 2px solid rgba(149, 113, 113, 0.88);
-    border-radius: 15px;
-    width: 600px;
-    height: 400px;
-    overflow: hidden;
-}
-.container img{
+.logo img {
   width: 100%;
   height: 100%;
   object-fit: contain;
 }
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+a {
+  text-decoration: none;
+  font-size: 16px;
+  color: black;
+}
+
+.nav a,
+select {
+  padding: 6px 10px;
+  border-radius: 8px;
+  transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
 .home {
   border-bottom: 2px solid black;
 }
 
+.other:hover,
+select:hover {
+  transform: scale(1.06);
+  background-color: rgba(239, 68, 68, 0.14);
+  color: #dc2626;
+}
+
+.Search {
+  flex: 1;
+  max-width: 360px;
+}
+
 #search {
-  padding: 0 20px;
+  padding: 0 18px;
   border-radius: 15px;
   height: 40px;
   width: 100%;
-  max-width: 400px;
   border: 2px solid rgba(149, 113, 113, 0.88);
+  background-color: white;
+  outline: none;
+}
+
+.ikonat {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.like a,
+.shporta a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 7px;
+  border-radius: 50%;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.like img,
+.shporta img {
+  width: 26px;
+  height: 26px;
+  object-fit: contain;
+  display: block;
+}
+
+.like a:hover,
+.shporta a:hover {
+  transform: scale(1.1);
+  background-color: rgba(239, 68, 68, 0.16);
 }
 
 .login {
-  margin-left: 0;
   border: 2px solid green;
   border-radius: 15px;
-  padding: 5px 10px;
-  transition: all 0.3s ease;
+  padding: 6px 14px;
+  transition: transform 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
   background: green;
 }
 
 .login a {
   color: white;
-  background: green;
+  font-weight: bold;
 }
 
 .login:hover {
-  transform: scale(1.1);
+  transform: scale(1.08);
+  background: #ef4444;
+  border-color: #ef4444;
 }
 
 select {
   border: none;
   outline: none;
-  font-family: Arial, sans-serif;
+  background: transparent;
   font-size: 16px;
   color: black;
-}
-
-select:hover {
-  transform: scale(1.1);
+  cursor: pointer;
 }
 
 main {
+  flex: 1;
   display: flex;
-  box-sizing: border-box;
   flex-direction: column;
-  gap: 20px;
+  gap: 24px;
+  padding: 20px;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 20px auto 0;
+  border: 2px solid rgba(149, 113, 113, 0.88);
+  border-radius: 15px;
+  width: 600px;
+  max-width: 100%;
+  height: 400px;
+  overflow: hidden;
+  background-color: rgba(255, 255, 255, 0.85);
+}
+
+.container img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
 }
 
 .radhit-content {
-  background-color: white(149, 113, 113, 0.88);
+  background-color: rgba(255, 255, 255, 0.9);
   border-radius: 15px;
   display: flex;
   width: 100%;
-  height: 200px;
+  min-height: 180px;
   border: 2px solid rgba(149, 113, 113, 0.88);
   justify-content: center;
   align-items: center;
   flex-direction: column;
-  gap: 10px;
-  margin: 20px 0;
+  gap: 12px;
+  margin: 10px 0;
   padding: 20px;
 }
 
 .radhit-content h2 {
-  background-color: inherit;
   margin: 0;
-  margin-bottom: 40px;
 }
 
 .radhit-content input[type="range"] {
   width: 100%;
+  max-width: 500px;
   accent-color: rgba(149, 113, 113, 0.88);
 }
 
@@ -147,11 +214,10 @@ button {
   background-color: white;
   color: black;
   cursor: pointer;
-  margin-top: 20px;
 }
 
 button:hover {
-  transform: scale(1.1);
+  transform: scale(1.08);
   background-color: rgba(149, 113, 113, 0.88);
   color: white;
 }
@@ -162,11 +228,18 @@ button:hover {
   gap: 20px;
 }
 
+.permbajtja h2 {
+  text-align: center;
+  background-color: rgba(255, 255, 255, 0.88);
+  padding: 8px 16px;
+  border-radius: 12px;
+  align-self: center;
+}
+
 .produktet {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
   gap: 20px;
-  margin: 0 20px;
 }
 
 .permbajtja-content {
@@ -178,116 +251,84 @@ button:hover {
   padding: 16px;
   border: 2px solid black;
   border-radius: 20px;
-  width: 350px;
+  background-color: rgba(255, 255, 255, 0.95);
   width: 100%;
   min-width: 0;
 }
 
-.permbajtja h2 {
-  text-align: center;
-}
-
 .foto {
   width: 100%;
-  height: 220px;
+  height: 200px;
   display: flex;
   justify-content: center;
   align-items: center;
 }
 
-.foto img {
+.foto img,
+#Albania,
+#Adem,
+#Muj,
+#KapelShqiponja,
+#uqk {
   width: 150px;
   height: 150px;
-  object-fit: cover; /* e prerë pa u deformuar */
+  object-fit: cover;
+  border-radius: 10px;
 }
 
 .permbajtja-content p {
-  min-height: 3.6em; /* vend për 3 rreshta */
-}
-
-#prosit {
-  margin-top: auto;
-  padding: 8px 20px;
-  border-radius: 15px;
-}
-
-#prosit:hover {
-  transform: scale(1.1);
-  background-color: rgba(149, 113, 113, 0.88);
-}
-
-#uqk {
-  width: 100%;
-  height: auto;
+  min-height: 3.6em;
 }
 
 .cmimi {
-  margin-top: 20px;
+  margin-top: auto;
 }
 
 .cmimi p {
   font-size: 18px;
 }
 
-#Albania {
-  width: 100%;
-  height: auto;
+#prosit {
+  padding: 8px 20px;
+  border-radius: 15px;
 }
 
-#Adem {
-  width: 200px;
-  height: 200px;
-}
-
-#Muj {
-  width: 200px;
-  height: 200px;
-}
 
 footer {
   border-top: 4px solid rgb(102, 102, 153);
-  margin-top: 60px;
-  height: 300px;
+  margin-top: 40px;
+  min-height: 240px;
   width: 100%;
   background-color: #14213d;
+  padding: 20px;
 }
 
 footer h2 {
   text-align: center;
   color: white;
-  background-color: #14213d;
-  margin-top: 20px;
+  margin-top: 10px;
 }
 
 .prindi {
   display: flex;
-  margin-top: 60px;
+  flex-wrap: wrap;
+  margin-top: 30px;
   padding: 20px;
   justify-content: space-between;
+  gap: 20px;
   width: 100%;
-  background-color: #14213d;
 }
 
 .footer-content {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  justify-content: flex-start;
-  gap: 40px;
-  background-color: #14213d;
-  padding-left: 70px;
-  padding-right: 60px;
+  gap: 16px;
+  padding: 0 30px;
 }
 
 .footer-content p {
   margin: 0;
   font-size: 14px;
   color: white;
-  background-color: #14213d;
 }
-
-#KapelShqiponja {
-  width: 200px;
-  height: 200px;
-}
-
