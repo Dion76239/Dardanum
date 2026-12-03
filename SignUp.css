@@ -10,10 +10,13 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-    background: linear-gradient(135deg, #1a0505 0%, #4a0a0a 55%, #141414 100%);
+    background-image: url("fotot/Lbackgroun.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
     padding: 20px;
 }
-
 div.SignUp {
     width: 100%;
     max-width: 420px;
