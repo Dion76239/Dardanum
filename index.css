@@ -67,7 +67,6 @@ a {
 select {
   padding: 6px 10px;
   border-radius: 8px;
-  transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
 }
 
 .home {
@@ -76,9 +75,9 @@ select {
 
 .other:hover,
 select:hover {
-  transform: scale(1.06);
-  background-color: rgba(239, 68, 68, 0.14);
-  color: #dc2626;
+  transform: scale(1.01);
+  background-color: rgba(149, 113, 113, 0.88);
+
 }
 
 .Search {
@@ -94,6 +93,12 @@ select:hover {
   border: 2px solid rgba(149, 113, 113, 0.88);
   background-color: white;
   outline: none;
+}
+
+#search:focus {
+    outline: none;
+    border: 1px solid rgba(157, 134, 134, 0.88);
+    box-shadow: 0 0 8px rgba(157, 134, 134, 0.88);
 }
 
 .ikonat {
@@ -122,8 +127,8 @@ select:hover {
 
 .like a:hover,
 .shporta a:hover {
-  transform: scale(1.1);
-  background-color: rgba(239, 68, 68, 0.16);
+  transform: scale(1.01);
+  background-color: rgba(149, 113, 113, 0.88);
 }
 
 .login {
@@ -141,8 +146,6 @@ select:hover {
 
 .login:hover {
   transform: scale(1.08);
-  background: #ef4444;
-  border-color: #ef4444;
 }
 
 select {
@@ -249,7 +252,7 @@ button:hover {
   text-align: center;
   gap: 12px;
   padding: 16px;
-  border: 2px solid black;
+  border: 2px solid rgba(149, 113, 113, 0.88);
   border-radius: 20px;
   background-color: rgba(255, 255, 255, 0.95);
   width: 100%;
@@ -337,68 +340,74 @@ footer h2 {
   .navbar {
    justify-content: center;
     padding: 15px 20px;
-    gap: 15px;
+    gap: 18px;
     }
 
     .logo {
-      width: 45px;
+      width: 50px;
       height: 50px;
-    }
-
-    .nav{
-     justify-content: center;
-     gap: 10px;
     }
 
     .search {
       width: 100%;
-      max-width: 450px;
-      flex: 1 1 350px;  
-    }
-
-    .ikonat {
-      justify-content: center;
-    }
-
-    main {
-    padding: 15px;
-    gap: 20px;
+      max-width: 400px;
     }
 
     .container {
     width: 100%;
-    max-width: 600px;
+    max-width: 1000px;
+    max-height: 1500px;
     height: 350px;
    }
 
    .produktet {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 20px;
+    gap: 22px;
   }
 
   .permbajtja-content {
-    padding: 16px;
+    padding: 15px;
+  }
+
+  .cmimi{
+    padding-top:16px;
+
+  }
+  .btn-shto{
+    margin-left: 10px;
   }
 
   .foto {
-    height: 180px;
+  width: 100%;
+  height: 150px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+ img,
+#Albania,
+#Adem,
+#Muj,
+#KapelShqiponja,
+#uqk {
+  width: 200px;
+  height: 150px;
+  border-radius: 10px;
+}
+
+#prosit {
+ margin-left: 15px;
+}
+  
+  .prindi{
+    display:flex;
+    justify-content: center;
+    flex-direction:row
   }
 
-  footer {
-    padding: 20px;
-  }
-
-  .prindi {
-    display: flex;
-    
-  }
-
-  .footer-content {
-    width: 100%;
-    padding: 0 15px;
-    box-sizing: border-box;
-    margin-bottom: 20px;
-  }
+  #maps{
+  margin-left: 120px;
+}
 
 
 }

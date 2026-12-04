@@ -32,3 +32,6 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   });
 });
+
+const numriFotografive=document.querySelectorAll(".foto img").length;
+console.log(numriFotografive);
