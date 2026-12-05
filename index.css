@@ -256,7 +256,6 @@ button:hover {
   border-radius: 20px;
   background-color: rgba(255, 255, 255, 0.95);
   width: 100%;
-  min-width: 0;
 }
 
 .foto {
@@ -335,6 +334,79 @@ footer h2 {
   font-size: 14px;
   color: white;
 }
+
+  .Rreth-nesh {
+    margin-top: 70px;
+   display: flex;
+   flex-direction: column;
+   gap: 15px;
+   padding: 20px;
+  border: 2px solid rgba(149, 113, 113, 0.88);
+  border-radius: 20px;
+  background-color: rgba(255, 255, 255, 0.95);
+  width: 100%;
+    
+  }
+
+  .Rreth-nesh h2,h3,h4 {
+    text-align: center;
+    padding: 8px 16px;
+  }
+
+
+  .Rreth-neshFemij {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px;
+    border: 2px solid rgba(149, 113, 113, 0.88);
+    border-radius: 20px;
+    background-color: rgba(255, 255, 255, 0.95);
+    width: 100%;
+  }
+
+  .Rreth-neshFemij p{
+    text-align: center;
+    margin: 0;
+    font-size: 18px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  }
+  
+  .bokset{
+    display: flex;
+    gap: 20px;
+   flex-direction: row;
+    justify-content: space-between;
+   flex-wrap: wrap;
+   margin: 0 40px;
+  }
+
+  .boks{
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+    border: 2px solid rgba(149, 113, 113, 0.88);
+    border-radius: 20px;
+    background-color: rgba(255, 255, 255, 0.95);
+    width: 150px;
+    padding: 10px;
+    
+  }
+
+  
+
+  .boks p{
+    text-align: center;
+    margin: 0;
+    font-size: 14px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  }
+
+
+
+
+
+
 
 @media (max-width: 900px) {
   .navbar {
