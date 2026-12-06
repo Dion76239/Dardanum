@@ -67,14 +67,13 @@ a {
 select {
   padding: 6px 10px;
   border-radius: 8px;
-  transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
 }
 
 .other:hover,
 select:hover {
-  transform: scale(1.06);
-  background-color: rgba(239, 68, 68, 0.14);
-  color: #dc2626;
+  transform: scale(1.01);
+  background-color: rgba(149, 113, 113, 0.88);
+
 }
 
 .Search {
@@ -90,6 +89,12 @@ select:hover {
   border: 2px solid rgba(149, 113, 113, 0.88);
   background-color: white;
   outline: none;
+}
+
+#search:focus {
+    outline: none;
+    border: 1px solid rgba(157, 134, 134, 0.88);
+    box-shadow: 0 0 8px rgba(157, 134, 134, 0.88);
 }
 
 .ikonat {
@@ -118,8 +123,8 @@ select:hover {
 
 .like a:hover,
 .shporta a:hover {
-  transform: scale(1.1);
-  background-color: rgba(239, 68, 68, 0.16);
+  transform: scale(1.01);
+  background-color: rgba(149, 113, 113, 0.88);
 }
 
 .login {
@@ -137,8 +142,6 @@ select:hover {
 
 .login:hover {
   transform: scale(1.08);
-  background: #ef4444;
-  border-color: #ef4444;
 }
 
 select {
@@ -245,11 +248,10 @@ button:hover {
   text-align: center;
   gap: 12px;
   padding: 16px;
-  border: 2px solid black;
+  border: 2px solid rgba(149, 113, 113, 0.88);
   border-radius: 20px;
   background-color: rgba(255, 255, 255, 0.95);
   width: 100%;
-  min-width: 0;
 }
 
 .foto {
@@ -327,4 +329,358 @@ footer h2 {
   margin: 0;
   font-size: 14px;
   color: white;
+}
+
+  .Rreth-nesh {
+    margin-top: 70px;
+   display: flex;
+   flex-direction: column;
+   gap: 15px;
+   padding: 20px;
+  border: 2px solid rgba(149, 113, 113, 0.88);
+  border-radius: 20px;
+  background-color: rgba(255, 255, 255, 0.95);
+  width: 100%;
+    
+  }
+
+  .Rreth-nesh h2,h3,h4 {
+    text-align: center;
+    padding: 8px 16px;
+  }
+
+
+  .Rreth-neshFemij {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px;
+    border: 2px solid rgba(149, 113, 113, 0.88);
+    border-radius: 20px;
+    background-color: rgba(255, 255, 255, 0.95);
+    width: 100%;
+  }
+
+  .Rreth-neshFemij p{
+    text-align: center;
+    margin: 0;
+    font-size: 18px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  }
+  
+  .bokset{
+    display: flex;
+    gap: 20px;
+   flex-direction: row;
+    justify-content: space-between;
+   flex-wrap: wrap;
+   margin: 0 40px;
+  }
+
+  .boks{
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+    border: 2px solid rgba(149, 113, 113, 0.88);
+    border-radius: 20px;
+    background-color: rgba(255, 255, 255, 0.95);
+    width: 150px;
+    padding: 10px;
+    
+  }
+
+  
+
+  .boks p{
+    text-align: center;
+    margin: 0;
+    font-size: 14px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  }
+
+
+
+
+
+
+
+@media (max-width: 900px) {
+  .navbar {
+   justify-content: center;
+    padding: 15px 20px;
+    gap: 18px;
+    }
+
+    .logo {
+      width: 50px;
+      height: 50px;
+    }
+
+    .search {
+      width: 100%;
+      max-width: 400px;
+    }
+
+    .container {
+    width: 100%;
+    max-width: 1000px;
+    max-height: 1500px;
+    height: 350px;
+   }
+
+   .produktet {
+    gap: 22px;
+  }
+
+  .permbajtja-content {
+    padding: 15px;
+  }
+
+  .cmimi{
+    padding-top:16px;
+
+  }
+  .btn-shto{
+    margin-left: 10px;
+  }
+
+  .foto {
+  width: 100%;
+  height: 150px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+ img,
+#Albania,
+#Adem,
+#Muj,
+#KapelShqiponja,
+#uqk {
+  width: 200px;
+  height: 150px;
+  border-radius: 10px;
+}
+
+#prosit {
+ margin-left: 15px;
+}
+  
+  .prindi{
+    display:flex;
+    justify-content: center;
+    flex-direction:row
+  }
+
+  #maps{
+  margin-left: 120px;
+}
+
+
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    align-items: center;
+    padding: 15px;
+    gap: 15px;
+  }
+
+  .logo {
+    width: 60px;
+    height: 60px;
+  }
+
+  .nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    gap: 10px;
+  }
+
+  .nav a,
+  .nav select {
+    font-size: 15px;
+  }
+
+  .Search {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  #search {
+    width: 100%;
+  }
+
+  .ikonat {
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .login {
+    text-align: center;
+  }
+
+  main {
+    padding: 10px;
+    gap: 15px;
+  }
+
+  .container {
+    width: 100%;
+    height: 250px;
+    margin: 10px auto;
+  }
+
+  .radhit-content {
+    padding: 15px;
+    min-height: 150px;
+  }
+
+  .radhit-content h2 {
+    font-size: 18px;
+    text-align: center;
+  }
+
+  .produktet {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .permbajtja h2 {
+    font-size: 19px;
+    text-align: center;
+  }
+
+  .permbajtja-content {
+    width: 100%;
+    padding: 15px;
+  }
+
+  .foto {
+    height: 180px;
+  }
+
+  .permbajtja-content p {
+    min-height: auto;
+    font-size: 14px;
+  }
+
+  .cmimi p {
+    font-size: 16px;
+  }
+
+  footer {
+    padding: 15px;
+    min-height: auto;
+  }
+
+  .prindi {
+    flex-direction: column;
+    align-items: center;
+    padding: 15px 5px;
+    gap: 25px;
+  }
+
+  .footer-content {
+    padding: 0;
+    width: 100%;
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer-content p {
+    font-size: 13px;
+    overflow-wrap: anywhere;
+  }
+}
+
+@media (max-width: 380px) {
+
+  .navbar {
+    padding: 10px;
+    gap: 12px;
+  }
+
+  .nav {
+    gap: 8px;
+  }
+
+  .nav a{
+    font-size: 13px;
+    padding: 6px;
+  }
+  .nav select {
+    font-size: 13px;
+    padding: 6px;
+  }
+
+  .Search {
+    width: 100%;
+  }
+
+  #search {
+    height: 35px;
+    padding: 0 10px;
+  }
+
+  .container {
+    height: 200px;
+  }
+
+  main {
+    padding: 8px;
+  }
+
+  .radhit-content {
+    padding: 10px;
+  }
+
+  .radhit-content h2 {
+    font-size: 16px;
+  }
+
+  .permbajtja h2 {
+    font-size: 16px;
+    padding: 8px;
+  }
+
+  .permbajtja-content {
+    padding: 10px;
+    border-radius: 15px;
+  }
+
+  .permbajtja-content h3 {
+    font-size: 16px;
+  }
+
+  .foto {
+    height: 150px;
+  }
+
+  .foto img,
+  #Albania,
+  #Adem,
+  #Muj,
+  #KapelShqiponja,
+  #uqk {
+    width: 130px;
+    height: 130px;
+  }
+
+  button {
+    padding: 8px 12px;
+    font-size: 13px;
+  }
+
+  footer h2 {
+    font-size: 18px;
+  }
+
+  .footer-content p {
+    font-size: 12px;
+  }
 }

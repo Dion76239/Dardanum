@@ -32,10 +32,3 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   });
 });
-const categorySelect = document.getElementById("category");
-
-categorySelect.addEventListener("change", function () {
-  if (this.value) {
-    window.location.href = this.value;
-  }
-});
