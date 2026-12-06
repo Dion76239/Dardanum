@@ -29,7 +29,7 @@ header {
   background: linear-gradient(to right, rgb(159, 43, 43) 50%, black 50%);
 }
 
-/* Navbar */
+
 .navbar {
   display: flex;
   justify-content: space-between;
@@ -62,6 +62,19 @@ header {
   gap: 12px;
   flex-wrap: wrap;
 }
+.logo {
+  display: flex;
+  align-items: center;
+  height: 55px;
+}
+
+.logo img {
+  width: auto;
+  height: 100%;
+  max-width: 160px;
+  object-fit: contain;
+  display: block;
+}
 
 .nav a {
   text-decoration: none;
@@ -79,12 +92,32 @@ header {
   background-color: rgba(239, 68, 68, 0.14);
   color: #dc2626;
 }
-
-.nav a.home {
-  border-bottom: 2px solid #c8102e;
+.ikonat{
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.like img{
+  width: 24px;  
+  height: 24px;
+  display: block;
+}
+.login a{
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 600;
+  color: #181818;
+  padding: 6px 12px;
+  border-radius: 8px;
+  white-space: nowrap;
+  transition: transform 0.2s ease;
+}
+.login a:hover {
+  background-color: #c8102e;
+  border-color: #c8102e;
+  color: #ffffff;
 }
 
-/* Main & Shporta */
 main {
   flex: 1;
   display: flex;
@@ -142,7 +175,6 @@ main {
 }
 
 #order-list li::after {
-  content: "Hiq (x1)";
   font-size: 12px;
   font-weight: 600;
   color: #b91c1c;
