@@ -273,6 +273,17 @@ button:hover {
   object-fit: cover;
   border-radius: 10px;
 }
+.foto img,
+#Albania,
+#Adem,
+#Muj,
+#KapelShqiponja,
+#uqk {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 10px;
+}
 
 .permbajtja-content p {
   min-height: 3.6em;

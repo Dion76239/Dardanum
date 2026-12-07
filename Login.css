@@ -4,12 +4,14 @@
 
 body {
   margin: 0;
+  min-height: 100vh;
   display: flex;
   justify-content: center;
   align-items: center;
-  background-image:
-    linear-gradient(rgba(255, 255, 255, 0.35), rgba(255, 255, 255, 0.35)),
-    url("fotot/IndexBackground.png");
+  background-image:url("fotot/IndexBackground.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
   padding: 20px;
   font-family: Georgia, "Times New Roman", Times, serif;
 }
@@ -42,20 +44,18 @@ body {
   margin-bottom: 12px;
 }
 
-
 .Logo img {
   max-height: 85px;
   width: auto;
   object-fit: contain;
-  margin-right: 0px;
 }
 
 label {
-  color: #black;
+  color: #000000;
   font-size: 15px;
   margin-top: 6px;
   margin-bottom: 2px;
-  font-weight:bold
+  font-weight: bold;
 }
 
 input {
@@ -71,22 +71,22 @@ input {
 }
 
 input:focus {
-    outline: none;
-    border: 1px solid rgba(157, 134, 134, 0.88);
-    box-shadow: 0 0 8px rgba(157, 134, 134, 0.88);
+  outline: none;
+  border-color: rgba(157, 134, 134, 0.95);
+  box-shadow: 0 0 8px rgba(157, 134, 134, 0.88);
 }
 
-
-.butonat{
+.butonat {
   display: flex;
   justify-content: space-between;
+  align-items: center;
   gap: 15px;
+  margin-top: 18px;
 }
 
-button[type="submit"]{
+button[type="submit"] {
   width: 100px;
   height: 44px;
-  margin-top: 18px;
   background-color: #1e7e34;
   color: #ffffff;
   font-size: 16px;
@@ -94,74 +94,68 @@ button[type="submit"]{
   font-family: Georgia, "Times New Roman", Times, serif;
   border: none;
   border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.2s ease;
 }
 
-button:hover {
-  transform: scale(1.01);
+button[type="submit"]:hover {
+  transform: scale(1.02);
   background-color: #25963f;
 }
 
 .signup-btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
   width: 100px;
   height: 44px;
-  margin-top: 20px;
   background-color: rgba(149, 113, 113, 0.88);
-  color: white;
+  color: #ffffff;
   font-size: 16px;
   font-weight: bold;
   font-family: Georgia, "Times New Roman", Times, serif;
   border-radius: 10px;
-  text-align: center;
-  padding-top:  13px;
   text-decoration: none;
+  transition: transform 0.2s ease, background-color 0.2s ease;
 }
 
-
 .signup-btn:hover {
-  background-color: rgba(157, 134, 134, 0.88);
-  transform: scale(1.01);
-
+  background-color: rgba(157, 134, 134, 0.95);
+  transform: scale(1.02);
 }
 
 @media (max-width: 380px) {
-  
-  .butonat{
-    display: flex;
+  .butonat {
     flex-direction: row;
+    gap: 10px;
   }
 
-  button[type="submit"]{
+  button[type="submit"],
+  .signup-btn {
     width: 80px;
-   
+    font-size: 14px;
   }
-  .signup-btn{
-    width: 80px;
-   
-  }
-
-  
 }
 
 @media (max-width: 300px) {
-  
-  .butonat{
-    display: flex;
-    flex-direction: space;
-    align-items: center;
-    gap:0px;
+  .Login-form {
+    padding: 24px 16px;
   }
-  button[type="submit"]{
-      width: 55px;
-      font-size: 12px;
-    }
 
-  .signup-btn{
-    width: 55px;
+  .butonat {
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 6px;
+  }
+
+  button[type="submit"],
+  .signup-btn {
+    width: 65px;
+    height: 40px;
     font-size: 12px;
   }
-  label{
+
+  label {
     text-align: center;
   }
-  
-  
 }
