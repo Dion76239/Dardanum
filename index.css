@@ -69,10 +69,6 @@ select {
   border-radius: 8px;
 }
 
-.home {
-  border-bottom: 2px solid black;
-}
-
 .other:hover,
 select:hover {
   transform: scale(1.01);

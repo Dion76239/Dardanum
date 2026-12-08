@@ -32,6 +32,10 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   });
 });
+const categorySelect = document.getElementById("category");
 
-const numriFotografive=document.querySelectorAll(".foto img").length;
-console.log(numriFotografive);
+categorySelect.addEventListener("change", function () {
+  if (this.value) {
+    window.location.href = this.value;
+  }
+});
