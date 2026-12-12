@@ -1,40 +1,81 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
     <title>Contact</title>
 </head>
 <body>
-    
-    <div class="titulliK">
-    <h2>Na kontaktoni</h2>
-
-    <p>Për çdo pytje dhe paqartësi na kontaktoni</p>
-    <br><br><br>
-            <input type="email" name="email" id="email" required placeholder="Shenoni email tuaj:">
-
-            <input type="text" name="emri" id="emri" required placeholder="Shenoni ketu emrin tuaj">
-
-    </div>
-    <div class="kontaktet">
+    <header>
+      <div class="Kuq"></div>
+    </header>
 
 
-    <div class="ikonaK">
-        <nav class="dardanum">
-            <nav class="ft">
-                <img src="" alt="">
-            </nav>
-            <h3>Rreth nesh</h3>
-        </nav>
 
-        <nav class="telefoni">
-            <h3>Telefoni</h3>
-        </nav>
-        <nav></nav>
+    <nav class="navbar">
+      <div class="logo">
+        <img src="fotot/DardanumImg.png" alt="Logo" />
+      </div>
 
-    </div>
+      <div class="nav">
+        <a class="other" href="index.html">Home</a>
+        <a class="other" href="RethNesh.html">Rreth Nesh</a>
+        <a class="home" href="Contact.html">Kontakti</a>
+        <a class="other" href="">Shërbimet</a>
+
+        <select class="other" id="category">
+          <option value="index.html">Te Gjitha Kategorit</option>
+          <option value="KpeletDhePlisat.html">Kapela/Plisa</option>
+          <option value="Flamuj.html">Flamuj</option>
+          <option value="Bluzat.html">Bluzat</option>
+          <option value="Pikturat.html">Pikturat</option>
+        </select>
+      </div>
+
+      <div class="Search">
+        <label for="search"></label>
+        <input id="search" type="text" placeholder="🔍 Search..." />
+      </div>
+
+      <div class="ikonat">
+        <div class="shporta">
+          <a href="Shporta.html"
+            ><img src="fotot/trolley.png" alt="shporta"
+          /></a>
+        </div>
+      </div>
+
+      <div class="login">
+        <a href="Login.html">Login</a>
+      </div>
+    </nav>
+
+    <main>
         
-    </div>
+        <article class="contact-article">
+            <img src="fotot/DardanumImg.png" alt="">
+
+            <section class="contact-section">
+                <h3>Për çdo pytje dhe paqartësi na kontaktoni</h3>
+                <form>
+                    <label for="emri">Emri:</label>
+                    <input type="text" id="emri" name="emri" required>
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="mesazhi">Mesazhi:</label>
+                    <textarea id="mesazhi" name="mesazhi" required></textarea>
+
+                    <button type="submit">Dërgo</button>
+
+                </form>
+            </section>
+        </article>
+
+
+    </main>
+
+    
+  
 </body>
 </html>

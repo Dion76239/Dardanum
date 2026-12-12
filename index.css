@@ -76,6 +76,10 @@ select:hover {
 
 }
 
+.home{
+  border-bottom: 2px solid black;
+
+}
 .Search {
   flex: 1;
   max-width: 360px;
@@ -202,7 +206,6 @@ main {
 
 .radhit-content input[type="range"] {
   width: 100%;
-  max-width: 500px;
   accent-color: rgba(149, 113, 113, 0.88);
 }
 
@@ -236,8 +239,8 @@ button:hover {
 }
 
 .produktet {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  display: flex;
+  flex-wrap: wrap;
   gap: 20px;
 }
 
@@ -251,7 +254,9 @@ button:hover {
   border: 2px solid rgba(149, 113, 113, 0.88);
   border-radius: 20px;
   background-color: rgba(255, 255, 255, 0.95);
-  width: 100%;
+  width: 400px;
+  margin: 0 auto;
+  align-self: center;
 }
 
 .foto {
@@ -271,6 +276,17 @@ button:hover {
   width: 150px;
   height: 150px;
   object-fit: cover;
+  border-radius: 10px;
+}
+.foto img,
+#Albania,
+#Adem,
+#Muj,
+#KapelShqiponja,
+#uqk {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
   border-radius: 10px;
 }
 
@@ -399,7 +415,112 @@ footer h2 {
   }
 
 
+  .contact-article{
+   display: flex;
+   flex-direction:column;
+   gap:20px;
+   padding:20px;
+   border: 2px solid rgba(149, 113, 113, 0.88);
+    border-radius: 20px;
+    background-color: rgba(255, 255, 255, 0.95);
+    width:100%;
+    width: 500px;
+    margin:0 280px;
 
+  }
+
+  .contact-section {
+    display: flex;
+    flex-direction:column;
+    text-align: center;
+    gap: 15px;
+  }
+
+  form{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+    width: 100%;
+    padding: 20px;
+     border: 2px solid rgba(149, 113, 113, 0.88);
+    border-radius: 20px;
+    background-color: rgba(255, 255, 255, 0.95);
+  }
+
+  label {
+  color: #000000;
+  font-size: 15px;
+  margin-top: 6px;
+  margin-bottom: 2px;
+  font-weight: bold;
+}
+
+input {
+  width: 300px;
+  height: 42px;
+  padding: 0 12px;
+  border-radius: 8px;
+  border: 2px solid rgba(149, 113, 113, 0.88);
+  background-color: #ffffff;
+  color: #141414;
+  font-size: 15px;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+input:focus {
+  outline: none;
+  border-color: rgba(157, 134, 134, 0.95);
+  box-shadow: 0 0 8px rgba(157, 134, 134, 0.88);
+}
+button[type="submit"] {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 100px;
+  height: 44px;
+  background-color: rgba(149, 113, 113, 0.88);
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: bold;
+  font-family: Georgia, "Times New Roman", Times, serif;
+  border-radius: 10px;
+  text-decoration: none;
+  transition:
+    transform 0.2s ease,
+    background-color 0.2s ease;
+}
+
+button[type="submit"]:hover {
+  background-color: rgba(157, 134, 134, 0.95);
+  transform: scale(1.02);
+}
+
+#mesazhi{
+  color: #000000;
+  font-size: 15px;
+  margin-top: 6px;
+  margin-bottom: 2px;
+  width: 400px;
+  height:100px;
+  border-radius: 8px;
+  border: 2px solid rgba(149, 113, 113, 0.88);
+  background-color: #ffffff;
+}
+
+#mesazhi:focus {
+  outline: none;
+  border-color: rgba(157, 134, 134, 0.95);
+  box-shadow: 0 0 8px rgba(157, 134, 134, 0.88);
+}
+
+.contact-article img{
+ width: 120px;
+ height: auto;
+  align-self: center;
+}
 
 
 
