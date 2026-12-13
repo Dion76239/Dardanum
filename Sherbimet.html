@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+  <title>Sherbimet</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+   <header>
+      <div class="Kuq"></div>
+    </header>
+
+
+
+    <nav class="navbar">
+      <div class="logo">
+        <img src="fotot/DardanumImg.png" alt="Logo" />
+      </div>
+
+      <div class="nav">
+        <a class="home" href="">Home</a>
+        <a class="other" href="RethNesh.html">Rreth Nesh</a>
+        <a class="other" href="Contact.html">Kontakti</a>
+        <a class="other" href="">Shërbimet</a>
+
+        <select class="other" id="category">
+          <option value="index.html">Te Gjitha Kategorit</option>
+          <option value="KpeletDhePlisat.html">Kapela/Plisa</option>
+          <option value="Flamuj.html">Flamuj</option>
+          <option value="Bluzat.html">Bluzat</option>
+          <option value="Pikturat.html">Pikturat</option>
+        </select>
+      </div>
+
+      <div class="Search">
+        <label for="search"></label>
+        <input id="search" type="text" placeholder="🔍 Search..." />
+      </div>
+
+      <div class="ikonat">
+        <div class="shporta">
+          <a href="Shporta.html"
+            ><img src="fotot/trolley.png" alt="shporta"
+          /></a>
+        </div>
+      </div>
+
+      <div class="login">
+        <a href="Login.html">Login</a>
+      </div>
+      </nav>
+
+      <main>
+  <div id="kontenti">
+      <h2>Historia Jon Nuk harrohet</h2>
+      <img name ="imazhet" id="sliderat">
+
+      <button onclick="ndrroIMG()">NEXT</button>
+      </div>
+      </main>
+      <script src="index.js"></script>
+
+    <script>
+      let i=0;
+
+      let imagesArrey = [
+        "fotot/Femija.jpg",
+        "fotot/UQK_Soliders.webp",
+      ];
+
+      function ndrroIMG(){
+        document.getElementById("sliderat").src = imagesArrey[i];
+
+          if(i <imagesArrey.length - 1){
+            i++;
+
+          }else{
+            i =0;
+          }
+      }
+      
+      document.addEventListener("load", ndrroIMG());
+    </script>
+</body>
+</html>
