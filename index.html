@@ -11,8 +11,6 @@
       <div class="Kuq"></div>
     </header>
 
-
-
     <nav class="navbar">
       <div class="logo">
         <img src="fotot/DardanumImg.png" alt="Logo" />
@@ -22,7 +20,7 @@
         <a class="home" href="">Home</a>
         <a class="other" href="RethNesh.html">Rreth Nesh</a>
         <a class="other" href="Contact.html">Kontakti</a>
-        <a class="other" href="">Shërbimet</a>
+        <a class="other" href="Sherbimet.html">Shërbimet</a>
 
         <select class="other" id="category">
           <option value="index.html">Te Gjitha Kategorit</option>
@@ -174,10 +172,7 @@
           >
             <h3>Pikturë e Adem Jasharit – Komandanti Legjendar</h3>
             <div class="foto">
-
               <img src="fotot/Adem_Jashari.jpg" alt="" id="Adem" />
-              
-
             </div>
             <p>
               Një vepër artistike kushtuar Adem Jasharit, simbolit të qëndresës,
@@ -220,13 +215,11 @@
             <h3>Muj Krasniqi – Simbol i Qëndresës</h3>
             <div class="foto">
               <img
-
                 src="fotot/Muj_Krasniqi.png"
                 alt=""
                 id="Muj"
                 src="fotot/Muj Krasniqi_ Snowbound Patriotism.png"
                 alt="Muj Krasniqi"
-
               />
             </div>
             <p>
@@ -250,12 +243,9 @@
             <h3>Kapelë Shqiponja Kuq e Zi 🇦🇱</h3>
             <div class="foto">
               <img
-
                 src="fotot/Albanian_Eagle_Black_Cap.png"
                 alt=""
                 id="KapelShqiponja"
-
-
               />
             </div>
             <p>
@@ -276,13 +266,7 @@
           >
             <h3>Kapelë Shqipëri & Kosovë 🇦🇱🇽🇰</h3>
             <div class="foto">
-              <img
-
-                src="fotot/Albanian-Kosovo.png"
-                alt=""
-                id="KapelShqiponja"
-  
-              />
+              <img src="fotot/Albanian-Kosovo.png" alt="" id="KapelShqiponja" />
             </div>
             <p>
               Ngjyra: Kuq, zi dhe blu, Dizajni: Shqiponja dykrenare dhe harta e
@@ -302,12 +286,7 @@
           >
             <h3>Kapelë Kosova 🇽🇰</h3>
             <div class="foto">
-              <img
-
-                src="fotot/Kosova_Cap.png"
-                alt=""
-                id="KapelShqiponja"
-              />
+              <img src="fotot/Kosova_Cap.png" alt="" id="KapelShqiponja" />
             </div>
             <p>
               Ngjyra: Blu me hartën e Kosovës dhe 6 yjet, Madhësia: E
@@ -327,15 +306,7 @@
           >
             <h3>Kapelë UÇK e kuqe</h3>
             <div class="foto">
-              <img
-
-                src="fotot/UQK_Red_Cap.png"
-                alt=""
-                id="KapelShqiponja"
-
-      
-
-              />
+              <img src="fotot/UQK_Red_Cap.png" alt="" id="KapelShqiponja" />
             </div>
             <p>Ngjyra: E Kuqe dhe e Zez, Madhësia: E rregullueshme.</p>
             <div class="cmimi">
@@ -352,12 +323,7 @@
           >
             <h3>Kapelë UÇK e zezë</h3>
             <div class="foto">
-              <img
-
-                src="fotot/UQK_ALBANIA.png"
-                alt=""
-                id="KapelShqiponja"
-              />
+              <img src="fotot/UQK_ALBANIA.png" alt="" id="KapelShqiponja" />
             </div>
             <p>
               Ngjyra: E zezë me qëndisje të kuqe dhe ari, Madhësia: E
@@ -493,14 +459,12 @@
       </section>
 
       <div id="kontenti">
-      <h2>Historia Jon Nuk harrohet</h2>
-      <img name ="imazhet" id="sliderat">
+        <h2>Historia Jon Nuk harrohet</h2>
+        <img name="imazhet" id="sliderat" />
 
-      <button onclick="ndrroIMG()">NEXT</button>
+        <button onclick="ndrroIMG()">NEXT</button>
       </div>
     </main>
-
-
 
     <footer>
       <h2>Kontaktet</h2>
@@ -520,24 +484,20 @@
     <script src="index.js"></script>
 
     <script>
-      let i=0;
+      let i = 0;
 
-      let imagesArrey = [
-        "fotot/Femija.jpg",
-        "fotot/UQK_Soliders.webp",
-      ];
+      let imagesArrey = ["fotot/Femija.jpg", "fotot/UQK_Soliders.webp"];
 
-      function ndrroIMG(){
+      function ndrroIMG() {
         document.getElementById("sliderat").src = imagesArrey[i];
 
-          if(i <imagesArrey.length - 1){
-            i++;
-
-          }else{
-            i =0;
-          }
+        if (i < imagesArrey.length - 1) {
+          i++;
+        } else {
+          i = 0;
+        }
       }
-      
+
       document.addEventListener("load", ndrroIMG());
     </script>
   </body>

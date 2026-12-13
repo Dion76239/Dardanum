@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="sq">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Porosia — Dardanum</title>
+    <link rel="stylesheet" href="Porosia.css" />
+  </head>
+  <body>
+    <header>
+      <div class="Kuq"></div>
+    </header>
+
+    <nav class="navbar">
+      <div class="logo">
+        <a href="index.html"><img src="fotot/DardanumImg.png" alt="Logo" /></a>
+      </div>
+
+      <div class="nav">
+        <a class="other" href="index.html">Home</a>
+        <a class="other" href="RethNesh.html">Rreth Nesh</a>
+        <a class="other" href="Contact.html">Kontakti</a>
+        <a class="other" href="Sherbimet.html">Shërbimet</a>
+
+        <select
+          class="other"
+          id="category"
+          onchange="if (this.value) window.location.href = this.value;"
+        >
+          <option value="index.html">Te Gjitha Kategorit</option>
+          <option value="KpeletDhePlisat.html">Kapela/Plisa</option>
+          <option value="Flamuj.html">Flamuj</option>
+          <option value="Bluzat.html">Bluzat</option>
+          <option value="Pikturat.html">Pikturat</option>
+        </select>
+      </div>
+
+      <div class="Search">
+        <label for="search"></label>
+        <input id="search" type="text" placeholder="🔍 Search..." />
+      </div>
+
+      <div class="ikonat">
+        <div class="like">
+          <a href="like.html"><img src="fotot/like.png" alt="like" /></a>
+        </div>
+        <div class="shporta">
+          <a href="Shporta.html"
+            ><img src="fotot/trolley.png" alt="shporta"
+          /></a>
+        </div>
+      </div>
+
+      <div class="login">
+        <a href="Login.html">Login</a>
+      </div>
+    </nav>
+
+    <main>
+      <div class="porosia-wrapper">
+        <section class="porosia-forma-box">
+          <h2>Të Dhënat e Porosisë dhe Pagesës</h2>
+
+          <form id="forma-porosise" onsubmit="perfundoPorosine(event)">
+            <div class="input-group">
+              <label for="emri">Emri dhe Mbiemri</label>
+              <input
+                type="text"
+                id="emri"
+                placeholder="P.sh. Agim Krasniqi"
+                required
+              />
+            </div>
+
+            <div class="input-row">
+              <div class="input-group">
+                <label for="telefoni">Numri i Telefonit</label>
+                <input
+                  type="tel"
+                  id="telefoni"
+                  placeholder="+383 49 000 000"
+                  required
+                />
+              </div>
+
+              <div class="input-group">
+                <label for="qyteti">Qyteti</label>
+                <input
+                  type="text"
+                  id="qyteti"
+                  placeholder="P.sh. Lipjan / Prishtinë"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="input-group">
+              <label for="adresa">Adresa e Dërgesës</label>
+              <input
+                type="text"
+                id="adresa"
+                placeholder="Rruga, lagjja, numri i shtëpisë/banesës"
+                required
+              />
+            </div>
+
+            <div class="input-group">
+              <label for="menyra-pageses">Mënyra e Pagesës</label>
+              <select id="menyra-pageses" onchange="ndryshoPagesen()">
+                <option value="cash">
+                  Pagesë në dorë (Cash kur vjen porosia)
+                </option>
+                <option value="karte">Pagesë me Kartelë Bankare</option>
+              </select>
+            </div>
+
+            <div id="detaje-kartes" class="karta-box">
+              <div class="karta-header">
+                <span>💳 Të Dhënat e Kartelës</span>
+                <span class="karta-llojet">VISA / Mastercard</span>
+              </div>
+
+              <div class="input-group">
+                <label for="emri-kartes">Emri dhe Mbiemri në Kartelë</label>
+                <input
+                  type="text"
+                  id="emri-kartes"
+                  placeholder="AGIM KRASNIQI"
+                />
+              </div>
+
+              <div class="input-group">
+                <label for="nr-kartes">Numri i Kartelës</label>
+                <input
+                  type="text"
+                  id="nr-kartes"
+                  placeholder="1234 5678 9012 3456"
+                  maxlength="19"
+                  inputmode="numeric"
+                  oninput="formatoNrKartes(this)"
+                />
+              </div>
+
+              <div class="input-row">
+                <div class="input-group">
+                  <label for="skadimi">Data e Skadimit (MM/VV)</label>
+                  <input
+                    type="text"
+                    id="skadimi"
+                    placeholder="08/28"
+                    maxlength="5"
+                    inputmode="numeric"
+                    oninput="formatoSkadimin(this)"
+                  />
+                </div>
+
+                <div class="input-group">
+                  <label for="cvv">Kodi i Sigurisë (CVV)</label>
+                  <input
+                    type="password"
+                    id="cvv"
+                    placeholder="123"
+                    maxlength="4"
+                    inputmode="numeric"
+                    oninput="this.value = this.value.replace(/\D/g, '')"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <div class="forma-butonat">
+              <a href="Shporta.html" class="btn-kthehu">← Kthehu te Shporta</a>
+              <button type="submit" class="btn-konfirmo">
+                Konfirmo Porosinë
+              </button>
+            </div>
+          </form>
+
+          <p id="mesazh-konfirmimi"></p>
+        </section>
+
+        <aside class="porosia-permbledhje">
+          <h3>Përmbledhja e Porosisë</h3>
+          <ul id="porosia-items"></ul>
+          <div class="permbledhje-total">
+            <span>Totali për pagesë:</span>
+            <strong>€<span id="porosia-total">0.00</span></strong>
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <script src="Porosia.js"></script>
+  </body>
+</html>
