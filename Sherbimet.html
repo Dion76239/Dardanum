@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="sq">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shërbimet — Dardanum</title>
+    <link rel="stylesheet" href="index.css" />
+    <link rel="stylesheet" href="Sherbimet.css" />
+  </head>
+  <body>
+    <header>
+      <div class="Kuq"></div>
+    </header>
+
+    <nav class="navbar">
+      <div class="logo">
+        <a href="index.html"
+          ><img src="fotot/DardanumImg.png" alt="Logo Dardanum"
+        /></a>
+      </div>
+
+      <div class="nav">
+        <a class="other" href="index.html">Home</a>
+        <a class="other" href="RethNesh.html">Rreth Nesh</a>
+        <a class="other" href="Contact.html">Kontakti</a>
+        <a class="home" href="Sherbimet.html">Shërbimet</a>
+
+        <select
+          class="other"
+          id="category"
+          onchange="if (this.value) window.location.href = this.value;"
+        >
+          <option value="index.html">Te Gjitha Kategorit</option>
+          <option value="KpeletDhePlisat.html">Kapela/Plisa</option>
+          <option value="Flamuj.html">Flamuj</option>
+          <option value="Bluzat.html">Bluzat</option>
+          <option value="Pikturat.html">Pikturat</option>
+        </select>
+      </div>
+
+      <div class="Search">
+        <label for="search"></label>
+        <input id="search" type="text" placeholder="🔍 Search..." />
+      </div>
+
+      <div class="ikonat">
+        <div class="shporta">
+          <a href="Shporta.html"
+            ><img src="fotot/trolley.png" alt="shporta"
+          /></a>
+        </div>
+      </div>
+
+      <div class="login">
+        <a href="Login.html">Login</a>
+      </div>
+    </nav>
+
+    <main>
+      <section class="sherbimet-section">
+        <h2>Shërbimet Tona</h2>
+        <p class="sherbimet-pershkrim">
+          Ofrojmë produkte dhe shërbime të dedikuara për ruajtjen e identitetit,
+          historisë dhe simboleve kombëtare shqiptare.
+        </p>
+
+        <div class="sherbimet-grid">
+          <div class="sherbimi-card">
+            <h3>Printim Personalizuar në Bluza</h3>
+            <p>
+              Bluza me motive kombëtare, emblema të UÇK-së, simbole dardane ose
+              dizajne sipas dëshirës në pambuk cilësor.
+            </p>
+          </div>
+
+          <div class="sherbimi-card">
+            <h3>Flamuj dhe Simbole Kombëtare</h3>
+            <p>
+              Furnizim me flamuj shqiptarë, të Kosovës, të UÇK-së dhe flamuj
+              historikë për festa, ngjarje kulturore dhe ambient të jashtëm ose
+              të brendshëm.
+            </p>
+          </div>
+
+          <div class="sherbimi-card">
+            <h3>Portrete & Piktura Historike</h3>
+            <p>
+              Realizim dhe printim portretesh artistike të figurave të njohura
+              kombëtare e ushtarake si dhuratë ose element dekorativ.
+            </p>
+          </div>
+
+          <div class="sherbimi-card">
+            <h3>Plisa & Kapela Tradicionale</h3>
+            <p>
+              Plisa artizanalë dhe kapela me qëndisje patriotike në madhësi të
+              ndryshme për aktivitete kulturore, folklorike dhe dhurata.
+            </p>
+          </div>
+
+          <div class="sherbimi-card">
+            <h3>Porosi me Shumë (Për Grupe & Evente)</h3>
+            <p>
+              Zbritje dhe përgatitje e porosive më të mëdha për shoqata, klube,
+              përvjetorë historikë dhe organizime të ndryshme.
+            </p>
+          </div>
+
+          <div class="sherbimi-card">
+            <h3>Dërgim në Gjithë Kosovën</h3>
+            <p>
+              Dërgesë të shpejtë me postë në adresën tuaj në Prishtinë, Lipjan
+              dhe çdo qytet tjetër, me pagesë në dorë ose me kartelë.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <h2>Kontaktet</h2>
+      <section class="prindi">
+        <div class="footer-content" id="footercontent1">
+          <p>Telefon: +383 49 123 456</p>
+          <p>Email: info@dardanum.com</p>
+        </div>
+
+        <div class="footer-content" id="footercontent2">
+          <p id="maps">Google Maps</p>
+          <p>Adresa: Rruga e Dardanumit, Nr. 1, Prishtinë, Kosovë</p>
+        </div>
+      </section>
+    </footer>
+  </body>
+</html>

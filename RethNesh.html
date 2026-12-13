@@ -1,13 +1,12 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
+  <head>
+    <title>Rreth Nesh</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
 
-  <title> Rreth  Nesh</title>
-   <link rel="stylesheet" href="index.css" />
-</head>
-
-<body>
-  <header>
+  <body>
+    <header>
       <div class="Kuq"></div>
     </header>
 
@@ -20,7 +19,7 @@
         <a class="other" href="index.html">Home</a>
         <a class="home" href="RethNesh.html">Rreth Nesh</a>
         <a class="other" href="Contact.html">Kontakti</a>
-        <a class="other" href="">Shërbimet</a>
+        <a class="other" href="Sherbimet.html">Shërbimet</a>
 
         <select class="other" id="category">
           <option value="Te gjita kategorit">Te Gjitha Kategorit</option>
@@ -35,6 +34,7 @@
         <label for="search"></label>
         <input id="search" type="text" placeholder="🔍 Search..." />
       </div>
+
       <div class="ikonat">
         <div class="shporta">
           <a href="Shporta.html"
@@ -49,72 +49,103 @@
     </nav>
 
     <main>
-      <section class = "Rreth-nesh">
-       
+      <div id="kontenti">
+        <h2>Historia Jon Nuk harrohet</h2>
+
+        <img id="sliderImg" src="fotot/Femija.jpg" alt="" />
+        <video
+          id="sliderVideo"
+          controls
+          muted
+          style="
+            display: none;
+            width: 500px;
+            height: 220px;
+            max-width: 100%;
+            object-fit: contain;
+          "
+        ></video>
+
+        <button type="button" onclick="ndrroIMG()">NEXT</button>
+      </div>
+
+      <section class="Rreth-nesh">
         <h2>Rreth Nesh – Dardanum</h2>
-        
-    
-    <div class="Rreth-neshFemij">
-      <p>Dardanum është më shumë se një dyqan online. Është një simbol i krenarisë, identitetit dhe dashurisë për atdheun. </p>
-       <p> Ne kemi krijuar Dardanum me qëllimin që të sjellim produkte unike patriotike, të cilat përfaqësojnë historinë, kulturën dhe vlerat tona kombëtare. Nga plisat tradicionale te flamujt kuq e zi dhe simbolet e Kosovës, çdo produkt bart një pjesë të identitetit tonë.</p>
-       <p> Përmes produkteve tona, synojmë të ruajmë traditën dhe ta përcjellim atë te gjeneratat e reja, duke kombinuar simbolikën shqiptare me stilin modern.</p>
-     </div>
-      <h3>Pse Duhet Te Na vizitoni</h3>
-     <div class="bokset">
-      
-     <div class="boks">
-        <h4>01</h4>
-        <p>Ruajm Tradiden dhe Kulturen Shqipetare</p>
-      </div>
 
-      <div class="boks">
-         <h4>02</h4>
-        <p>Ofrojm Cilesi Dhe Kualitet ne produktet tona</p>
-       </div>
+        <div class="Rreth-neshFemij">
+          <p>
+            Dardanum është më shumë se një dyqan online. Është një simbol i
+            krenarisë, identitetit dhe dashurisë për atdheun.
+          </p>
+          <p>
+            Ne kemi krijuar Dardanum me qëllimin që të sjellim produkte unike
+            patriotike, të cilat përfaqësojnë historinë, kulturën dhe vlerat
+            tona kombëtare. Nga plisat tradicionale te flamujt kuq e zi dhe
+            simbolet e Kosovës, çdo produkt bart një pjesë të identitetit tonë.
+          </p>
+          <p>
+            Përmes produkteve tona, synojmë të ruajmë traditën dhe ta përcjellim
+            atë te gjeneratat e reja, duke kombinuar simbolikën shqiptare me
+            stilin modern.
+          </p>
+        </div>
 
-      <div class="boks">
-        <h4>03</h4>
-        <p>Ofrojm Shërbim të Shpejtë dhe të Besueshëm</p>
-      </div>
+        <h3>Pse Duhet Te Na vizitoni</h3>
+        <div class="bokset">
+          <div class="boks">
+            <h4>01</h4>
+            <p>Ruajm Tradiden dhe Kulturen Shqipetare</p>
+          </div>
 
-     
+          <div class="boks">
+            <h4>02</h4>
+            <p>Ofrojm Cilesi Dhe Kualitet ne produktet tona</p>
+          </div>
 
-     </div>
-     <h4 >Dardanum – Vesh krenarinë, mbaj identitetin!  🇦🇱🇽🇰</h4>
-         </section>
-          
+          <div class="boks">
+            <h4>03</h4>
+            <p>Ofrojm Shërbim të Shpejtë dhe të Besueshëm</p>
+          </div>
+        </div>
 
-     </div>
-     <div id="kontenti">
-      <h2>Historia Jon Nuk harrohet</h2>
-      <img name ="imazhet" id="sliderat">
+        <h4>Dardanum – Vesh krenarinë, mbaj identitetin! 🇦🇱🇽🇰</h4>
+      </section>
 
-      <button onclick="ndrroIMG()">NEXT</button>
-      </div>
       <script src="index.js"></script>
     </main>
+
     <script>
-      let i=0;
+      let i = 1;
 
       let imagesArrey = [
         "fotot/Femija.jpg",
         "fotot/UQK_Soliders.webp",
+        "video/vid1.mp4",
+        "video/vid2.mp4",
       ];
 
-      function ndrroIMG(){
-        document.getElementById("sliderat").src = imagesArrey[i];
+      function ndrroIMG() {
+        let gjerat = imagesArrey[i];
+        let foto = document.getElementById("sliderImg");
+        let video = document.getElementById("sliderVideo");
 
-          if(i <imagesArrey.length - 1){
-            i++;
+        if (gjerat.endsWith(".mp4")) {
+          foto.style.display = "none";
+          video.style.display = "block";
+          video.src = gjerat;
+          video.play();
+        } else {
+          video.pause();
+          video.style.display = "none";
+          foto.style.display = "block";
+          foto.src = gjerat;
+        }
 
-          }else{
-            i =0;
-          }
+        i++;
+        if (i >= imagesArrey.length) {
+          i = 0;
+        }
       }
-      
-      document.addEventListener("load", ndrroIMG());
     </script>
-</body>
-
-
+  </body>
 </html>

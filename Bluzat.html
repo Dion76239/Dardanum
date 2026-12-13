@@ -1,8 +1,10 @@
 <!doctype html>
-<html lang="en">
+<html lang="sq">
   <head>
-    <title>HomePage</title>
-    <link rel="stylesheet" href="index.css" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bluzat — Dardanum</title>
+    <link rel="stylesheet" href="Bluzat.css" />
   </head>
   <body>
     <header>
@@ -11,18 +13,24 @@
 
     <nav class="navbar">
       <div class="logo">
-        <img src="fotot/DardanumImg.png" alt="" />
+        <a href="index.html"
+          ><img src="fotot/DardanumImg.png" alt="Logo Dardanum"
+        /></a>
       </div>
 
       <div class="nav">
-        <a class="home" href="index.html">Home</a>
+        <a class="other" href="index.html">Home</a>
         <a class="other" href="RethNesh.html">Rreth Nesh</a>
         <a class="other" href="Contact.html">Kontakti</a>
         <a class="other" href="Sherbimet.html">Shërbimet</a>
 
-        <select class="other" id="category">
-          <option value="Bluzat.html">Bluzat</option>
-          <option value="index.html">Te gjita kategorit</option>
+        <select
+          class="other"
+          id="category"
+          onchange="if (this.value) window.location.href = this.value;"
+        >
+          <option value="Bluzat.html" selected>Bluzat</option>
+          <option value="index.html">Të Gjitha Kategoritë</option>
           <option value="KpeletDhePlisat.html">Kapela/Plisa</option>
           <option value="Pikturat.html">Pikturat</option>
           <option value="Flamuj.html">Flamuj</option>
@@ -41,8 +49,7 @@
 
     <main>
       <section class="radhit-content">
-        <h2>Radhit Sipas Cmimit</h2>
-
+        <h2>Radhit Sipas Çmimit</h2>
         <input type="range" min="0" max="100" value="50" id="range" />
         <button type="button">Radhit</button>
       </section>
@@ -67,8 +74,10 @@
             <div class="cmimi">
               <p><b>Çmimi: 18.99€</b></p>
             </div>
-            <button type="button" class="btn-shto">Shto në Shportë</button>
-            <button type="button" class="btn-porosit">Porosit</button>
+            <div class="butonat-bluze">
+              <button type="button" class="btn-shto">Shto në Shportë</button>
+              <button type="button" class="btn-porosit">Porosit</button>
+            </div>
           </div>
 
           <div
@@ -87,13 +96,15 @@
             <div class="cmimi">
               <p><b>Çmimi: 14.50€</b></p>
             </div>
-            <button type="button" class="btn-shto">Shto në Shportë</button>
-            <button type="button" class="btn-porosit">Porosit</button>
+            <div class="butonat-bluze">
+              <button type="button" class="btn-shto">Shto në Shportë</button>
+              <button type="button" class="btn-porosit">Porosit</button>
+            </div>
           </div>
 
           <div
             class="permbajtja-content menu-item"
-            data-name="BluzeAutokton"
+            data-name="Bluze Autokton"
             data-price="16.99"
           >
             <h3>Bluze Autokton</h3>
@@ -107,13 +118,15 @@
             <div class="cmimi">
               <p><b>Çmimi: 16.99€</b></p>
             </div>
-            <button type="button" class="btn-shto">Shto në Shportë</button>
-            <button type="button" class="btn-porosit">Porosit</button>
+            <div class="butonat-bluze">
+              <button type="button" class="btn-shto">Shto në Shportë</button>
+              <button type="button" class="btn-porosit">Porosit</button>
+            </div>
           </div>
 
           <div
             class="permbajtja-content menu-item"
-            data-name="BluzeUCK"
+            data-name="Bluze me emblemen e UÇK-së"
             data-price="15.99"
           >
             <h3>Bluze me emblemen e UÇK-së</h3>
@@ -127,8 +140,10 @@
             <div class="cmimi">
               <p><b>Çmimi: 15.99€</b></p>
             </div>
-            <button type="button" class="btn-shto">Shto në Shportë</button>
-            <button type="button" class="btn-porosit">Porosit</button>
+            <div class="butonat-bluze">
+              <button type="button" class="btn-shto">Shto në Shportë</button>
+              <button type="button" class="btn-porosit">Porosit</button>
+            </div>
           </div>
 
           <div
@@ -147,8 +162,32 @@
             <div class="cmimi">
               <p><b>Çmimi: 13.50€</b></p>
             </div>
-            <button type="button" class="btn-shto">Shto në Shportë</button>
-            <button type="button" class="btn-porosit">Porosit</button>
+            <div class="butonat-bluze">
+              <button type="button" class="btn-shto">Shto në Shportë</button>
+              <button type="button" class="btn-porosit">Porosit</button>
+            </div>
+          </div>
+
+          <div
+            class="permbajtja-content menu-item"
+            data-name="Bluze 100% Shqiptar"
+            data-price="12.99"
+          >
+            <h3>Bluze me 100% Shqiptar</h3>
+            <div class="foto">
+              <img src="fotot/Blu100Sh.png" alt="Bluze me 100% Shqiptar" />
+            </div>
+            <p>
+              Bluzë me motivin "100% Shqiptar", e thjeshtë dhe praktike për
+              ditët e ngrohta ose për t'u kombinuar lehtë.
+            </p>
+            <div class="cmimi">
+              <p><b>Çmimi: 12.99€</b></p>
+            </div>
+            <div class="butonat-bluze">
+              <button type="button" class="btn-shto">Shto në Shportë</button>
+              <button type="button" class="btn-porosit">Porosit</button>
+            </div>
           </div>
 
           <div
@@ -167,13 +206,15 @@
             <div class="cmimi">
               <p><b>Çmimi: 19.50€</b></p>
             </div>
-            <button type="button" class="btn-shto">Shto në Shportë</button>
-            <button type="button" class="btn-porosit">Porosit</button>
+            <div class="butonat-bluze">
+              <button type="button" class="btn-shto">Shto në Shportë</button>
+              <button type="button" class="btn-porosit">Porosit</button>
+            </div>
           </div>
         </div>
       </section>
     </main>
-    <script src="index.js"></script>
+
     <footer>
       <h2>Kontaktet</h2>
       <section class="prindi">
@@ -188,5 +229,7 @@
         </div>
       </section>
     </footer>
+
+    <script src="index.js"></script>
   </body>
 </html>
