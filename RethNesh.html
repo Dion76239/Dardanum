@@ -18,7 +18,7 @@
 
       <div class="nav">
         <a class="other" href="index.html">Home</a>
-        <a class="home" href="">Rreth Nesh</a>
+        <a class="home" href="RethNesh.html">Rreth Nesh</a>
         <a class="other" href="Contact.html">Kontakti</a>
         <a class="other" href="">Shërbimet</a>
 
@@ -85,7 +85,35 @@
           
 
      </div>
+     <div id="kontenti">
+      <h2>Historia Jon Nuk harrohet</h2>
+      <img name ="imazhet" id="sliderat">
+
+      <button onclick="ndrroIMG()">NEXT</button>
+      </div>
+      <script src="index.js"></script>
     </main>
+    <script>
+      let i=0;
+
+      let imagesArrey = [
+        "fotot/Femija.jpg",
+        "fotot/UQK_Soliders.webp",
+      ];
+
+      function ndrroIMG(){
+        document.getElementById("sliderat").src = imagesArrey[i];
+
+          if(i <imagesArrey.length - 1){
+            i++;
+
+          }else{
+            i =0;
+          }
+      }
+      
+      document.addEventListener("load", ndrroIMG());
+    </script>
 </body>
 
 

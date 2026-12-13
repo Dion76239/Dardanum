@@ -1,0 +1,334 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: Arial, sans-serif;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.35), rgba(255, 255, 255, 0.35)),
+    url("fotot/IndexBackground.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  color: #111111;
+}
+
+.Kuq {
+  width: 100%;
+  height: 7px;
+  background: linear-gradient(to right, rgb(159, 43, 43) 50%, black 50%);
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  width: 100%;
+  padding: 10px 20px;
+  background-color: rgba(255, 255, 255, 0.94);
+  border-bottom: 2px solid black;
+  gap: 15px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  width: 50px;
+  height: 60px;
+}
+
+.logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+a {
+  text-decoration: none;
+  font-size: 16px;
+  color: black;
+}
+
+.nav a,
+.nav select {
+  padding: 6px 10px;
+  border-radius: 8px;
+}
+
+.other:hover,
+.nav select:hover {
+  background-color: rgba(149, 113, 113, 0.88);
+}
+
+.nav select {
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 16px;
+  color: black;
+  cursor: pointer;
+}
+
+.Search {
+  flex: 1;
+  max-width: 360px;
+}
+
+#search {
+  padding: 0 18px;
+  border-radius: 15px;
+  height: 40px;
+  width: 100%;
+  border: 2px solid rgba(149, 113, 113, 0.88);
+  background-color: white;
+  outline: none;
+}
+
+.ikonat {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.like a,
+.shporta a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 7px;
+  border-radius: 50%;
+}
+
+.like img,
+.shporta img {
+  width: 26px;
+  height: 26px;
+  object-fit: contain;
+  display: block;
+}
+
+.like a:hover,
+.shporta a:hover {
+  background-color: rgba(149, 113, 113, 0.88);
+}
+
+.login {
+  border: 2px solid green;
+  border-radius: 15px;
+  padding: 6px 14px;
+  background: green;
+}
+
+.login a {
+  color: white;
+  font-weight: bold;
+}
+
+main {
+  flex: 1;
+  padding: 32px 20px;
+}
+
+.porosia-wrapper {
+  max-width: 1020px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.porosia-forma-box,
+.porosia-permbledhje {
+  background-color: rgba(255, 255, 255, 0.96);
+  border: 2px solid #181818;
+  border-radius: 18px;
+  padding: 24px 26px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.14);
+}
+
+.porosia-forma-box h2 {
+  font-size: 24px;
+  padding-bottom: 12px;
+  margin-bottom: 18px;
+  border-bottom: 2px solid rgb(159, 43, 43);
+}
+
+.porosia-permbledhje h3 {
+  font-size: 20px;
+  padding-bottom: 10px;
+  margin-bottom: 14px;
+  border-bottom: 2px solid #181818;
+}
+
+#forma-porosise {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.input-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.input-group label {
+  font-size: 14px;
+  font-weight: bold;
+  color: #222222;
+}
+
+.input-group input,
+.input-group select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1.5px solid rgba(149, 113, 113, 0.88);
+  border-radius: 10px;
+  font-size: 15px;
+  background-color: #ffffff;
+  color: #111111;
+}
+
+.input-group input:focus,
+.input-group select:focus {
+  outline: none;
+  border-color: rgb(159, 43, 43);
+}
+
+.karta-box {
+  display: none;
+  flex-direction: column;
+  gap: 12px;
+  background-color: #fdf7f6;
+  border: 2px solid rgb(159, 43, 43);
+  border-radius: 14px;
+  padding: 16px;
+}
+
+.karta-box.aktiv {
+  display: flex;
+}
+
+.karta-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  font-weight: bold;
+  color: rgb(159, 43, 43);
+  padding-bottom: 8px;
+  border-bottom: 1px dashed rgba(159, 43, 43, 0.45);
+}
+
+.karta-llojet {
+  font-size: 12px;
+  background-color: rgba(159, 43, 43, 0.12);
+  padding: 3px 8px;
+  border-radius: 6px;
+}
+
+.forma-butonat {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-top: 6px;
+  flex-wrap: wrap;
+}
+
+.btn-kthehu {
+  padding: 10px 16px;
+  border: 2px solid #181818;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: bold;
+  color: #181818;
+  background-color: #ffffff;
+}
+
+.btn-kthehu:hover {
+  background-color: #eeeeee;
+}
+
+.btn-konfirmo {
+  padding: 11px 22px;
+  border: none;
+  border-radius: 12px;
+  background-color: rgb(159, 43, 43);
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn-konfirmo:hover {
+  background-color: green;
+}
+
+#porosia-items {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+#porosia-items li {
+  display: flex;
+  justify-content: space-between;
+  padding: 9px 12px;
+  background-color: #f5f5f5;
+  border-left: 4px solid rgb(159, 43, 43);
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.permbledhje-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 12px;
+  border-top: 2px solid #dddddd;
+  font-size: 18px;
+}
+
+.permbledhje-total strong {
+  color: rgb(159, 43, 43);
+  font-size: 22px;
+}
+
+#mesazh-konfirmimi {
+  margin-top: 14px;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+@media (max-width: 768px) {
+  .porosia-wrapper {
+    grid-template-columns: 1fr;
+  }
+  .input-row {
+    grid-template-columns: 1fr;
+  }
+}
