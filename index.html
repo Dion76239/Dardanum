@@ -491,7 +491,16 @@
           </div>
         </div>
       </section>
+
+      <div id="kontenti">
+      <h2>Historia Jon Nuk harrohet</h2>
+      <img name ="imazhet" id="sliderat">
+
+      <button onclick="ndrroIMG()">NEXT</button>
+      </div>
     </main>
+
+
 
     <footer>
       <h2>Kontaktet</h2>
@@ -509,5 +518,27 @@
     </footer>
 
     <script src="index.js"></script>
+
+    <script>
+      let i=0;
+
+      let imagesArrey = [
+        "fotot/Femija.jpg",
+        "fotot/UQK_Soliders.webp",
+      ];
+
+      function ndrroIMG(){
+        document.getElementById("sliderat").src = imagesArrey[i];
+
+          if(i <imagesArrey.length - 1){
+            i++;
+
+          }else{
+            i =0;
+          }
+      }
+      
+      document.addEventListener("load", ndrroIMG());
+    </script>
   </body>
 </html>
